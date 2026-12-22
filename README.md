@@ -1,56 +1,83 @@
-# C / C++ Programming Practice
+# C & C++ Programming Practice
 
-A collection of C and C++ programming exercises focused on strengthening programming fundamentals, logical thinking, and problem-solving skills.
+A collection of beginner-friendly C and C++ programs created to strengthen programming fundamentals, logical thinking, and problem-solving skills.
 
-## Topics Covered
+## 📌 About This Repository
 
-- Basic Input and Output
-- Variables and Data Types
-- Conditional Statements
-- Loops
-- Functions
-- Arrays and Strings
-- Pattern Programming
-- Pointers
-- Object-Oriented Programming (C++)
-- Basic Data Structures and Algorithms
+This repository contains 30 practice programs covering basic programming concepts in C and C++.
 
-## Technologies Used
+The goal is to improve coding skills through practical examples and consistent programming practice.
 
-- C
-- C++
+## 🛠️ Technologies Used
 
-## Repository Structure
+- C Programming
+- C++ Programming
+- Git & GitHub
+
+## 📂 Repository Structure
 
 ```text
 c-cpp-practice/
 │
 ├── C/
-│   ├── basics/
-│   ├── loops/
-│   ├── functions/
-│   ├── arrays/
-│   └── patterns/
+│   └── basics/
+│       ├── hello_world.c
+│       ├── simple_calculator.c
+│       ├── even_odd.c
+│       ├── multiplication_table.c
+│       ├── factorial.c
+│       ├── prime_number.c
+│       ├── reverse_number.c
+│       ├── palindrome.c
+│       ├── fibonacci.c
+│       ├── armstrong_number.c
+│       ├── sum_of_digits.c
+│       ├── array_largest.c
+│       ├── array_smallest.c
+│       └── array_sum.c
 │
-├── C++/
-│   ├── basics/
-│   ├── oops/
-│   ├── arrays/
-│   └── dsa/
-│
-└── README.md
+└── C++/
+    └── basics/
+        ├── hello_world.cpp
+        ├── simple_calculator.cpp
+        ├── even_odd.cpp
+        ├── multiplication_table.cpp
+        ├── factorial.cpp
+        ├── prime_number.cpp
+        ├── reverse_number.cpp
+        ├── palindrome.cpp
+        ├── fibonacci.cpp
+        ├── armstrong_number.cpp
+        ├── sum_of_digits.cpp
+        ├── array_largest.cpp
+        ├── array_smallest.cpp
+        └── array_sum.cpp
 ```
 
-## Learning Goals
+## 📚 Concepts Covered
 
-- Strengthen programming fundamentals.
-- Improve logical thinking.
-- Practice problem-solving.
-- Understand core C and C++ concepts.
-- Build a strong foundation in Data Structures and Algorithms.
+- Basic Input and Output
+- Conditional Statements
+- Loops
+- Mathematical Operations
+- Number-Based Programs
+- Arrays
+- Problem Solving
+- Logical Thinking
 
-## Author
+## 🎯 Learning Objectives
 
-Sunny Kumar
+- Strengthen C and C++ fundamentals.
+- Improve logical and analytical thinking.
+- Practice problem-solving skills.
+- Build a foundation for Data Structures and Algorithms.
 
-GitHub: https://github.com/sunny7296
+## 👨‍💻 Author
+
+**Sunny Kumar**
+
+GitHub: [sunny7296](https://github.com/sunny7296)
+
+---
+
+⭐ If you find this repository useful, feel free to explore the programs!
