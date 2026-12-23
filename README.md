@@ -4,7 +4,7 @@ A collection of beginner-friendly C and C++ programs created to strengthen progr
 
 ## 📌 About This Repository
 
-This repository contains 30 practice programs covering basic programming concepts in C and C++.
+This repository contains 28 practice programs covering basic programming concepts in C and C++.
 
 The goal is to improve coding skills through practical examples and consistent programming practice.
 
